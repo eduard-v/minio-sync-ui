@@ -1,0 +1,14 @@
+services:
+  minio-sync:
+    build:
+      context: .
+      args:
+        MC_IMAGE: ${MC_IMAGE:-minio/mc:RELEASE.2025-07-16T15-35-03Z}
+    container_name: minio-sync
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    environment:
+      TZ: Europe/Moscow

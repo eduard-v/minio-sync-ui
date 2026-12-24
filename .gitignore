@@ -1,0 +1,10 @@
+data/*
+!data/.gitkeep
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.sqlite
+*.sqlite-*
+*.key
